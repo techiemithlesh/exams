@@ -190,7 +190,9 @@ class Authentication extends Authentication_Controller
             }
         }
         // $this->load->view('authentication/login', $this->data);
-        $this->load->view('authentication/login_new', $this->data);
+        // $this->load->view('authentication/login_new', $this->data);
+        // Exams build: redesigned login page.
+        $this->load->view('authentication/login_exams', $this->data);
         // $this->load->view('authentication/login_new_bg', $this->data);
     }
 

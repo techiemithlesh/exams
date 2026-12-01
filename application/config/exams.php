@@ -38,3 +38,13 @@ $config['exams_removed_permissions'] = [
     'fees_type', 'fees_group', 'fees_fine_setup', 'fees_allocation', 'collect_fees', 'fees_reminder',
     'due_invoice', 'invoice', 'fees_reports',
 ];
+
+/*
+| Branding shown on the redesigned login page (and later on other redesigned screens).
+| Support URL is used by the "Help & Support" button. Leave it empty to hide the button.
+*/
+$config['exams_school_name']  = 'Eduprojects International School';
+$config['exams_portal_name']  = 'Student Examination Portal';
+$config['exams_support_url']  = '#';
+$config['exams_privacy_url']  = 'authentication/PrivacyPolicy';
+$config['exams_terms_url']    = '#';
