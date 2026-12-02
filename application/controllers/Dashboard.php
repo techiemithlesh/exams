@@ -105,6 +105,29 @@ class Dashboard extends Admin_Controller
 
     public function home()
     {
+        // Exams build: students get the redesigned dashboard (views/exams). Parents keep the old one.
+        if (is_student_loggedin()) {
+            $this->load->model('exams_portal_model');
+            $this->load->helper('exams_portal');
+            $m = $this->exams_portal_model;
+            $profile = $m->profile();
+            $results = $m->results();
+            $this->data['title'] = translate('dashboard');
+            $this->data['profile'] = $profile;
+            $this->data['initial'] = strtoupper(mb_substr($profile['first_name'] ?: 'S', 0, 1));
+            $this->data['photo_url'] = (!empty($profile['photo']) && $profile['photo'] !== 'default.png' && is_file(FCPATH . 'uploads/images/student/' . $profile['photo']))
+                ? base_url('uploads/images/student/' . $profile['photo']) : '';
+            $this->data['online'] = $m->exams(0);
+            $this->data['live'] = $m->exams(1);
+            $this->data['offline'] = $m->offlineSchedule();
+            $this->data['results_all'] = $results;
+            $this->data['results'] = array_slice($results, 0, 4);
+            $this->data['notes'] = $m->notifications();
+            $this->data['nav'] = 'home';
+            $this->data['sub_page'] = 'exams/dashboard';
+            $this->load->view('exams/layout', $this->data);
+            return;
+        }
 
         $this->data['sub_page'] = 'userrole/student/home';
         $this->data['headerelements'] = array(

@@ -4,3 +4,6 @@ application/logs/
 .htaccess
 # Exams build: DB backup for phpMyAdmin import (contains real data)
 exams-db-backup.sql*
+
+# Temporary design reference images (local only)
+_design/
