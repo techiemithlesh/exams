@@ -12,6 +12,9 @@
 
 	<?php if (is_new_design()): ?>
 		<link rel="stylesheet" href="<?= base_url('assets/css/new_design.css'); ?>">
+		<!-- Exams build: shared student topbar -->
+		<link rel="stylesheet" href="<?= base_url('assets/exams/css/fonts.css'); ?>">
+		<link rel="stylesheet" href="<?= base_url('assets/exams/css/topbar.css?v=1'); ?>">
 	<?php endif; ?>
 
 	<?php

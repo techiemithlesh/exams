@@ -25,7 +25,8 @@ $this->data['is_new_design'] = $new_design;
 		if (!$new_design): ?>
 			<?php $this->load->view('layout/topbar.php'); ?>
 		<?php else: ?>
-			<?php $this->load->view('layout/topbar_new.php'); ?>
+			<?php // Exams build: student/parent topbar shared with the redesigned pages
+			$this->load->view('exams/topbar'); ?>
 		<?php endif; ?>
 		<div class="inner-wrapper">
 			<!-- sidebar -->

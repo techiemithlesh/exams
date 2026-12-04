@@ -31,54 +31,6 @@
   color: #999;
 }
 
-.topbar-student {
-  background: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 20px;
-  border-bottom: 3px solid #f0f0f0;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-  font-family: "Poppins", sans-serif;
-}
-
-.topbar-student .left-group {
-  display: flex;
-  align-items: center;
-}
-
-.topbar-student .logo {
-  margin-right: 15px;
-}
-
-.topbar-student .logo img {
-  height: 50px;
-}
-
-.topbar-student .branch-name {
-  font-size: 20px;
-  font-weight: 600;
-  color: #1c1c1c;
-}
-
-.topbar-student .right-icons {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  position: relative;
-}
-
-.topbar-student .right-icons img {
-  height: 28px;
-  width: 28px;
-  cursor: pointer;
-  transition: transform 0.2s ease;
-}
-
-.topbar-student .right-icons img:hover {
-  transform: scale(1.1);
-}
-
 .header-menubox {
   position: absolute;
   top: 45px;
